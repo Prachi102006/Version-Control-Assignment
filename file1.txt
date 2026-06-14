@@ -1,2 +1,1 @@
-This is first commit 
-"Third line added" 
+"First change" 
